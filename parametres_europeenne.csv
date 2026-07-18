@@ -1,0 +1,9 @@
+Paramètre,Valeur
+Sous-jacent (S),100
+Strike (K),100
+Taux sans risque (r),0.05
+Volatilité (sigma),0.2
+Maturité (T),1
+Type option,Europeenne
+Call ou Put,Call
+Méthode pricing,Monte Carlo

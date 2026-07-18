@@ -1,0 +1,3 @@
+C:\Users\pc\Desktop\Finance avec C++\Porojet C++\x64\Debug\Porojet C++.exe
+C:\Users\pc\Desktop\Finance avec C++\Projet C++2025\x64\Debug\Porojet C++.exe
+F:\Projet final C++2025\x64\Debug\Porojet C++.exe
